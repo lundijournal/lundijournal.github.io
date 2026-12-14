@@ -54,10 +54,11 @@ img { max-width: 100%; display: block; }
 .brand { display: flex; align-items: center; gap: 10px; color: var(--ink); font-family: var(--serif); font-size: 18px; }
 .brand img { width: 30px; height: 30px; border-radius: 7px; border: 1px solid var(--line); }
 .brand:hover { text-decoration: none; }
-.nav-links { display: flex; gap: 18px; font-size: 14px; }
+.nav-links { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 6px 18px; font-size: 14px; }
+.nav-links a { white-space: nowrap; }  /* 1.9.1：六种语言的链接放不下时整体换行，不再把“简体”“日本語”拆成竖排 */
 .nav-links a { color: var(--ink2); }
 .nav-links a[aria-current="page"] { color: var(--ink); font-weight: 600; }
-@media (max-width: 560px) { .nav-links { gap: 12px; font-size: 13px; } .brand span { display: none; } }
+@media (max-width: 560px) { .nav-links { gap: 4px 12px; font-size: 13px; } .brand span { display: none; } }
 
 /* 文章类页面（隐私政策、使用条款、技术支持） */
 .page { max-width: 720px; margin: 0 auto; padding: 40px 20px 80px; }
